@@ -62,11 +62,11 @@ app.post("/api/blood-request", (req, res) => {
   }
 
   const sql = `
-    INSERT INTO blood_requests
-      (patientName, patientAge, patientGender, patientEmail, patientAddress,
-       dateRequested, requestedBloodType, patientCondition,
-       urgency, hospital, doctorName, additionalInfo)
-    VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      INSERT INTO blood_requests
+        (patientName, patientAge, patientGender, patientEmail, patientAddress,
+        dateRequested, requestedBloodType, patientCondition,
+        urgency, hospital, doctorName, additionalInfo)
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
   `;
 
   db.query(
